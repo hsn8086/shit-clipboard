@@ -69,7 +69,7 @@ if (route.query.d && typeof route.query.d === "string") {
 function gen() {
   const input = strToU8(inp.value);
   const compressed = compressSync(input, { level: 9 });
-  const host = "https://shit-clipboard.zh314.xyx"
+  const host = "https://shit-clipboard.zh314.xyz"
   const url = `${host}/?d=${encodeURIComponent(
     u8ToB64(compressed)
       .replace(/\+/g, "-")
